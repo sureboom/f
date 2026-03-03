@@ -1,0 +1,18 @@
+# Flappy Bird DQN — Ubuntu + NVIDIA CUDA 依赖
+# 安装命令：pip install -r requirements_cuda.txt
+#
+# PyTorch 需要单独安装（根据 CUDA 版本选择）：
+#   CUDA 12.4:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#   CUDA 12.1:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   CUDA 11.8:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#   查看 CUDA 版本: nvidia-smi
+
+# 游戏环境（headless 模式下仅需 pygame，无需显示器）
+pygame>=2.6.0
+
+# 科学计算
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# 训练进度条
+tqdm>=4.65.0
